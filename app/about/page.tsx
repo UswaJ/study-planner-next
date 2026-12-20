@@ -1,0 +1,1 @@
+export default function About() {const label=process.env.PLANNER_LABEL||'Study Planner';return <><h1>About this project</h1><p>{label} is a small Next.js study catalogue created for Advanced Web Technologies.</p><p>It demonstrates server-rendered data, a client-side search, dynamic routes and a JSON API.</p></>}
